@@ -1,0 +1,113 @@
+package mt;
+
+#if (hl || heaps)
+class Key {
+	public static inline var BACKSPACE	= hxd.Key.BACKSPACE;
+	public static inline var TAB		= hxd.Key.TAB;
+	public static inline var ENTER		= hxd.Key.ENTER;
+	public static inline var SHIFT		= hxd.Key.SHIFT;
+	public static inline var CTRL		= hxd.Key.CTRL;
+	public static inline var ALT		= hxd.Key.ALT;
+	public static inline var ESCAPE		= hxd.Key.ESCAPE;
+	public static inline var SPACE		= hxd.Key.SPACE;
+	public static inline var PGUP		= hxd.Key.PGUP;
+	public static inline var PGDOWN		= hxd.Key.PGDOWN;
+	public static inline var END		= hxd.Key.END;
+	public static inline var HOME		= hxd.Key.HOME;
+	public static inline var LEFT		= hxd.Key.LEFT;
+	public static inline var UP			= hxd.Key.UP;
+	public static inline var RIGHT		= hxd.Key.RIGHT;
+	public static inline var DOWN		= hxd.Key.DOWN;
+	public static inline var INSERT		= hxd.Key.INSERT;
+	public static inline var DELETE		= hxd.Key.DELETE;
+
+	public static inline var NUMBER_0	= hxd.Key.NUMBER_0;
+	public static inline var NUMPAD_0	= hxd.Key.NUMPAD_0;
+
+	public static inline var A			= 65;
+	public static inline var B			= 66;
+	public static inline var C			= 67;
+	public static inline var D			= 68;
+	public static inline var E			= 69;
+	public static inline var F			= 70;
+	public static inline var G			= 71;
+	public static inline var H			= 72;
+	public static inline var I			= 73;
+	public static inline var J			= 74;
+	public static inline var K			= 75;
+	public static inline var L			= 76;
+	public static inline var M			= 77;
+	public static inline var N			= 78;
+	public static inline var O			= 79;
+	public static inline var P			= 80;
+	public static inline var Q			= 81;
+	public static inline var R			= 82;
+	public static inline var S			= 83;
+	public static inline var T			= 84;
+	public static inline var U			= 85;
+	public static inline var V			= 86;
+	public static inline var W			= 87;
+	public static inline var X			= 88;
+	public static inline var Y			= 89;
+	public static inline var Z			= 90;
+
+	public static inline function isDown(key:Int):Bool return hxd.Key.isDown(key);
+	public static inline function isPressed(key:Int):Bool return hxd.Key.isPressed(key);
+	public static inline function isToggled(key:Int):Bool return hxd.Key.isPressed(key);
+}
+#else
+class Key {
+	public static inline var BACKSPACE	= 8;
+	public static inline var TAB		= 9;
+	public static inline var ENTER		= 13;
+	public static inline var SHIFT		= 16;
+	public static inline var CTRL		= 17;
+	public static inline var ALT		= 18;
+	public static inline var ESCAPE		= 27;
+	public static inline var SPACE		= 32;
+	public static inline var PGUP		= 33;
+	public static inline var PGDOWN		= 34;
+	public static inline var END		= 35;
+	public static inline var HOME		= 36;
+	public static inline var LEFT		= 37;
+	public static inline var UP			= 38;
+	public static inline var RIGHT		= 39;
+	public static inline var DOWN		= 40;
+	public static inline var INSERT		= 45;
+	public static inline var DELETE		= 46;
+
+	public static inline var NUMBER_0	= 48;
+	public static inline var NUMPAD_0	= 96;
+
+	public static inline var A			= 65;
+	public static inline var B			= 66;
+	public static inline var C			= 67;
+	public static inline var D			= 68;
+	public static inline var E			= 69;
+	public static inline var F			= 70;
+	public static inline var G			= 71;
+	public static inline var H			= 72;
+	public static inline var I			= 73;
+	public static inline var J			= 74;
+	public static inline var K			= 75;
+	public static inline var L			= 76;
+	public static inline var M			= 77;
+	public static inline var N			= 78;
+	public static inline var O			= 79;
+	public static inline var P			= 80;
+	public static inline var Q			= 81;
+	public static inline var R			= 82;
+	public static inline var S			= 83;
+	public static inline var T			= 84;
+	public static inline var U			= 85;
+	public static inline var V			= 86;
+	public static inline var W			= 87;
+	public static inline var X			= 88;
+	public static inline var Y			= 89;
+	public static inline var Z			= 90;
+
+	public static inline function isDown(key:Int):Bool return false;
+	public static inline function isToggled(key:Int):Bool return false;
+	public static inline function isPressed(key:Int):Bool return false;
+}
+#end

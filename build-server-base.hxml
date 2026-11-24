@@ -1,0 +1,9 @@
+-cp src/common
+-cp src/compat
+-cp src
+-lib castle
+-lib format
+-D prod
+-w -WDeprecatedEnumAbstract
+-w -WDeprecated
+-main server.Core

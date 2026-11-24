@@ -1,0 +1,3 @@
+build-windows-base.hxml
+-main Boot
+-hl out/dev/MonsterHotel.hl

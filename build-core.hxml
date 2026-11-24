@@ -1,0 +1,10 @@
+-cp src/common
+-cp src/compat
+-cp .
+-lib castle
+-lib format
+-D prod
+-w -WDeprecatedEnumAbstract
+-w -WDeprecated
+-main tests.CoreSmoke
+--interp

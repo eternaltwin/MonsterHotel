@@ -1,0 +1,5 @@
+build-windows-base.hxml
+-main Boot
+-D port_full
+-D no-compilation
+-hl out/c/main.c

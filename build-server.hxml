@@ -1,0 +1,2 @@
+build-server-base.hxml
+-js out/server/core.cjs

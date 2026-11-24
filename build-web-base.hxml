@@ -1,0 +1,14 @@
+-cp src/app
+-cp src/client
+-cp src/common
+-cp src/compat
+-cp .
+-lib heaps
+-lib format
+-lib castle
+-D prod
+-D autoSave
+-D heaps-sprite
+-w -WDeprecatedEnumAbstract
+-w -WDeprecated
+-main BootWeb

@@ -1,0 +1,2021 @@
+{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-10-30T21:17:47Z",
+    "stats":  {
+                  "totalFiles":  114,
+                  "totalBytes":  23522727,
+                  "atlasesCount":  10,
+                  "directImagesCount":  3,
+                  "audioCount":  81,
+                  "fontsCount":  4,
+                  "languagesCount":  6
+              },
+    "atlases":  [
+                    {
+                        "alias":  "bgAssets.hd",
+                        "baseName":  "bgAssets.hd",
+                        "imagePath":  "res/atlas/bgAssets.hd.png",
+                        "xmlPath":  "res/atlas/bgAssets.hd.xml",
+                        "sourceImage":  "legacy/client/assets/bgAssets.hd.png",
+                        "sourceXml":  "legacy/client/assets/bgAssets.hd.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "73606444E2A9F07FD1643508CE8620155751011D349C6BD23094F0A867D6811A",
+                        "xmlSha256":  "FF5017B03AE463897F3AA806EAB8826DB9931A69C8C6C16401CC5F49EC0B50C4",
+                        "imageSize":  339783,
+                        "xmlSize":  4531
+                    },
+                    {
+                        "alias":  "custo0.hd",
+                        "baseName":  "custo0.hd",
+                        "imagePath":  "res/atlas/custo0.hd.png",
+                        "xmlPath":  "res/atlas/custo0.hd.xml",
+                        "sourceImage":  "legacy/client/assets/custo0.hd.png",
+                        "sourceXml":  "legacy/client/assets/custo0.hd.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "CFC741400CBA0555CD4A720060F2AB2A1D208E9560023966669BE0D9C0E19389",
+                        "xmlSha256":  "BE2F12D1C2400F91780002008E1AD46B2CB8254E19F83BE3974DFAB841DD792A",
+                        "imageSize":  1146434,
+                        "xmlSize":  19466
+                    },
+                    {
+                        "alias":  "intro",
+                        "baseName":  "intro",
+                        "imagePath":  "res/atlas/intro.png",
+                        "xmlPath":  "res/atlas/intro.xml",
+                        "sourceImage":  "legacy/client/assets/intro.png",
+                        "sourceXml":  "legacy/client/assets/intro.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "C56C19DBBFA392657EEFC7865BA44C285973CC97467DAE22AC63DD5DFB0B9DF0",
+                        "xmlSha256":  "0A4FC242E15DB8B7E25329103E90EA701158B6DAE7106A940E3618DC8AD1DD5A",
+                        "imageSize":  453987,
+                        "xmlSize":  2616
+                    },
+                    {
+                        "alias":  "monsters0.hd",
+                        "baseName":  "monsters0.hd",
+                        "imagePath":  "res/atlas/monsters0.hd.png",
+                        "xmlPath":  "res/atlas/monsters0.hd.xml",
+                        "sourceImage":  "legacy/client/assets/monsters0.hd.png",
+                        "sourceXml":  "legacy/client/assets/monsters0.hd.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "304A9EB988AAFF6A5FB86026E1B60CA902BCC0C50DBBE162F5228951D2916465",
+                        "xmlSha256":  "6E2D44877A8BCA9E4E3772DD5325977C1B2F91F0856B9DCAFBE948B411E1F5EF",
+                        "imageSize":  2573865,
+                        "xmlSize":  48102
+                    },
+                    {
+                        "alias":  "monsters1.hd",
+                        "baseName":  "monsters1.hd",
+                        "imagePath":  "res/atlas/monsters1.hd.png",
+                        "xmlPath":  "res/atlas/monsters1.hd.xml",
+                        "sourceImage":  "legacy/client/assets/monsters1.hd.png",
+                        "sourceXml":  "legacy/client/assets/monsters1.hd.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "292435CE01865911CB475CAF03D8681A1FAE317F0286E8B6A49832183F11DAF4",
+                        "xmlSha256":  "DBF62A8E574269D686A0B4CE641971D86437B72D457B45BC9C8CF006801F67ED",
+                        "imageSize":  1434495,
+                        "xmlSize":  21959
+                    },
+                    {
+                        "alias":  "monsters2.hd",
+                        "baseName":  "monsters2.hd",
+                        "imagePath":  "res/atlas/monsters2.hd.png",
+                        "xmlPath":  "res/atlas/monsters2.hd.xml",
+                        "sourceImage":  "legacy/client/assets/monsters2.hd.png",
+                        "sourceXml":  "legacy/client/assets/monsters2.hd.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "4E8F4FC56039C82B2453387E07763E57534CF05E5663B8473A9E2E4E0A3D79BC",
+                        "xmlSha256":  "1A4DAC3B93683253AE21F2E1736FC472836BF86A9D9F67C0B715950CCF6FC583",
+                        "imageSize":  1351031,
+                        "xmlSize":  22957
+                    },
+                    {
+                        "alias":  "preloader",
+                        "baseName":  "preloader",
+                        "imagePath":  "res/atlas/preloader.png",
+                        "xmlPath":  "res/atlas/preloader.xml",
+                        "sourceImage":  "legacy/client/assets/preloader.png",
+                        "sourceXml":  "legacy/client/assets/preloader.xml",
+                        "width":  1024,
+                        "height":  1024,
+                        "imageSha256":  "CBFE4F9E2AFF51022937E3040A27D87B6A9C99EE22D62293DF3C6E08F89E8289",
+                        "xmlSha256":  "4010A63DD10112D11AF75FDBB044A33AFD2965C9DF4D1D0793883DBB1388375A",
+                        "imageSize":  229461,
+                        "xmlSize":  5525
+                    },
+                    {
+                        "alias":  "rooms0",
+                        "baseName":  "rooms0",
+                        "imagePath":  "res/atlas/rooms0.png",
+                        "xmlPath":  "res/atlas/rooms0.xml",
+                        "sourceImage":  "legacy/client/assets/rooms0.png",
+                        "sourceXml":  "legacy/client/assets/rooms0.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "AE559C2BC8B8B1256251B2801872F5278CBC0882EDB009BF4257177A42F8FD8F",
+                        "xmlSha256":  "25104CBEEF0B2300A61009BCB9E0965EFD100026AD4D46DBC101394B7C141AC9",
+                        "imageSize":  2236516,
+                        "xmlSize":  1806
+                    },
+                    {
+                        "alias":  "tilesheet0",
+                        "baseName":  "tilesheet0",
+                        "imagePath":  "res/atlas/tilesheet0.png",
+                        "xmlPath":  "res/atlas/tilesheet0.xml",
+                        "sourceImage":  "legacy/client/assets/tilesheet0.png",
+                        "sourceXml":  "legacy/client/assets/tilesheet0.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "67DD6ACDB6603ED380156C0F8EA98D4FC9E03D228AFC6A73C3FBE83758A9D9B3",
+                        "xmlSha256":  "87925FE94455D8D479F4D4B44880CDEF1F2FA5BD1700448F3CE41B47D6B3FF6E",
+                        "imageSize":  2701049,
+                        "xmlSize":  56729
+                    },
+                    {
+                        "alias":  "tilesheet1",
+                        "baseName":  "tilesheet1",
+                        "imagePath":  "res/atlas/tilesheet1.png",
+                        "xmlPath":  "res/atlas/tilesheet1.xml",
+                        "sourceImage":  "legacy/client/assets/tilesheet1.png",
+                        "sourceXml":  "legacy/client/assets/tilesheet1.xml",
+                        "width":  2048,
+                        "height":  2048,
+                        "imageSha256":  "F5C2D518CE94E34AA2418B14C06A93C59D4C7F759F8A0DDEEBAFA65280DB67EC",
+                        "xmlSha256":  "599DCD1E8C64509A281D7028CF1DC54B9FDDB336575A4500DE82148EE560D6B6",
+                        "imageSize":  611818,
+                        "xmlSize":  3642
+                    }
+                ],
+    "audio":  [
+                  {
+                      "alias":  "_empty",
+                      "path":  "res/audio/_empty.ogg",
+                      "source":  "apk_decoded/assets/_empty.ogg",
+                      "type":  "sound",
+                      "size":  7583,
+                      "sha256":  "5B102A8B49B7AEF38ADA2F645BA6CB4B2474C195EDE24C47BDA899F64541BAD7"
+                  },
+                  {
+                      "alias":  "a_bird",
+                      "path":  "res/audio/a_bird.ogg",
+                      "source":  "apk_decoded/assets/a_bird.ogg",
+                      "type":  "sound",
+                      "size":  65785,
+                      "sha256":  "C7842E8307D2CD79554E9A34817296C8D528C9AA54597595DEA9973ADE590835"
+                  },
+                  {
+                      "alias":  "a_car1",
+                      "path":  "res/audio/a_car1.ogg",
+                      "source":  "apk_decoded/assets/a_car1.ogg",
+                      "type":  "sound",
+                      "size":  86566,
+                      "sha256":  "64286E3FE4DFC982F99EA5C7D4E5C419EEA8CFE48286C6497145FBA05BF3A02A"
+                  },
+                  {
+                      "alias":  "a_car2",
+                      "path":  "res/audio/a_car2.ogg",
+                      "source":  "apk_decoded/assets/a_car2.ogg",
+                      "type":  "sound",
+                      "size":  45391,
+                      "sha256":  "79BC30D4A41C722A9A5CCC1627F557C5C1E919D878A5039389B48CB2990CB6D3"
+                  },
+                  {
+                      "alias":  "a_car3",
+                      "path":  "res/audio/a_car3.ogg",
+                      "source":  "apk_decoded/assets/a_car3.ogg",
+                      "type":  "sound",
+                      "size":  70040,
+                      "sha256":  "38984F1C03D54F3F75F7A5E42D84A6683896047F407036F33496AD8C9EF5EFE7"
+                  },
+                  {
+                      "alias":  "a_car4",
+                      "path":  "res/audio/a_car4.ogg",
+                      "source":  "apk_decoded/assets/a_car4.ogg",
+                      "type":  "sound",
+                      "size":  94978,
+                      "sha256":  "D7A03FE63CCED34359348DD7838FA781B5786370050723214EB61A1C3C15CEC6"
+                  },
+                  {
+                      "alias":  "a_car5",
+                      "path":  "res/audio/a_car5.ogg",
+                      "source":  "apk_decoded/assets/a_car5.ogg",
+                      "type":  "sound",
+                      "size":  45138,
+                      "sha256":  "FEABB0316EBF8059E6DA5B1415C7084BCA38A78056A654D1E9E41A161CDFFDE8"
+                  },
+                  {
+                      "alias":  "a_cat1",
+                      "path":  "res/audio/a_cat1.ogg",
+                      "source":  "apk_decoded/assets/a_cat1.ogg",
+                      "type":  "sound",
+                      "size":  11594,
+                      "sha256":  "3D3D26D7B92DE0A1F217CBAE21622BCFCBC093C23E345AADDCAB7AE436ED948E"
+                  },
+                  {
+                      "alias":  "a_cat2",
+                      "path":  "res/audio/a_cat2.ogg",
+                      "source":  "apk_decoded/assets/a_cat2.ogg",
+                      "type":  "sound",
+                      "size":  11227,
+                      "sha256":  "DC0D973C423F9CC8B15941B353DF19BE8AD7933A469182AB12B1CC5EE4D0BB9F"
+                  },
+                  {
+                      "alias":  "a_dog",
+                      "path":  "res/audio/a_dog.ogg",
+                      "source":  "apk_decoded/assets/a_dog.ogg",
+                      "type":  "sound",
+                      "size":  12246,
+                      "sha256":  "ACEB7CBD001BA50C930721B3B8F8C77D235D0928EE260EDCD7DA10937BE20883"
+                  },
+                  {
+                      "alias":  "a_horn1",
+                      "path":  "res/audio/a_horn1.ogg",
+                      "source":  "apk_decoded/assets/a_horn1.ogg",
+                      "type":  "sound",
+                      "size":  11735,
+                      "sha256":  "9BA57029FCB18E076B5C4B819E278B1837CDD4D4A13A4CF79DE71A44FC59CB8C"
+                  },
+                  {
+                      "alias":  "a_horn2",
+                      "path":  "res/audio/a_horn2.ogg",
+                      "source":  "apk_decoded/assets/a_horn2.ogg",
+                      "type":  "sound",
+                      "size":  11144,
+                      "sha256":  "89210E0492AC9FD05A3511B297E7C4AF2D45FC89F032F43B9E07F62867D49C72"
+                  },
+                  {
+                      "alias":  "a_horn3",
+                      "path":  "res/audio/a_horn3.ogg",
+                      "source":  "apk_decoded/assets/a_horn3.ogg",
+                      "type":  "sound",
+                      "size":  8100,
+                      "sha256":  "4C2A4129F3E01C275E9042A208403623EFEC56179C550970AA27BB9D3A8188EE"
+                  },
+                  {
+                      "alias":  "a_horn4",
+                      "path":  "res/audio/a_horn4.ogg",
+                      "source":  "apk_decoded/assets/a_horn4.ogg",
+                      "type":  "sound",
+                      "size":  12095,
+                      "sha256":  "41F608BCFEE70D654953C8277AAE1580130AA6E599C4CB6872DE80400A911A3F"
+                  },
+                  {
+                      "alias":  "a_howl1",
+                      "path":  "res/audio/a_howl1.ogg",
+                      "source":  "apk_decoded/assets/a_howl1.ogg",
+                      "type":  "sound",
+                      "size":  20464,
+                      "sha256":  "8C5E410ECC605B4E18D96DD2070F77B340D43F7B5F9B0C6997DE0855DE6188B6"
+                  },
+                  {
+                      "alias":  "a_howl2",
+                      "path":  "res/audio/a_howl2.ogg",
+                      "source":  "apk_decoded/assets/a_howl2.ogg",
+                      "type":  "sound",
+                      "size":  20507,
+                      "sha256":  "11DC29536C11ADEBA0D50F9EA9A8060AA9EFA5982F68AD471E0093B0DDB3D6F9"
+                  },
+                  {
+                      "alias":  "a_howl3",
+                      "path":  "res/audio/a_howl3.ogg",
+                      "source":  "apk_decoded/assets/a_howl3.ogg",
+                      "type":  "sound",
+                      "size":  16062,
+                      "sha256":  "64BCF28EFABC644A511421E7EC8B1BD18DD4CDC0088F5A0526976FC519510A95"
+                  },
+                  {
+                      "alias":  "a_howl4",
+                      "path":  "res/audio/a_howl4.ogg",
+                      "source":  "apk_decoded/assets/a_howl4.ogg",
+                      "type":  "sound",
+                      "size":  14767,
+                      "sha256":  "074595ACA4FA29097F1E26FE80330D9592C74EC30EBAB6DC59CF6EC388C30359"
+                  },
+                  {
+                      "alias":  "a_wings",
+                      "path":  "res/audio/a_wings.ogg",
+                      "source":  "apk_decoded/assets/a_wings.ogg",
+                      "type":  "sound",
+                      "size":  20584,
+                      "sha256":  "0A9B1A9301CAD8CA43D75B370D7073103CE1B5217AC3115796F7C36A3D735625"
+                  },
+                  {
+                      "alias":  "ambiant",
+                      "path":  "res/audio/ambiant.ogg",
+                      "source":  "apk_decoded/assets/ambiant.ogg",
+                      "type":  "music",
+                      "size":  2399463,
+                      "sha256":  "FD693A54144D1B6527444EF524879C2AF7E05A7E6B303031E25495B1BDD3BC30"
+                  },
+                  {
+                      "alias":  "boost1",
+                      "path":  "res/audio/boost1.ogg",
+                      "source":  "apk_decoded/assets/boost1.ogg",
+                      "type":  "sound",
+                      "size":  46128,
+                      "sha256":  "30490E65BA9112EA01339CECC60EE36015D426A9EAC0FF5949963D378AA14E47"
+                  },
+                  {
+                      "alias":  "boost1b",
+                      "path":  "res/audio/boost1b.ogg",
+                      "source":  "apk_decoded/assets/boost1b.ogg",
+                      "type":  "sound",
+                      "size":  47611,
+                      "sha256":  "A82DF66CAEEEC4E476F3FA54040AFE290675A36EAA4053F6C3B1501C0F22A06E"
+                  },
+                  {
+                      "alias":  "boost2",
+                      "path":  "res/audio/boost2.ogg",
+                      "source":  "apk_decoded/assets/boost2.ogg",
+                      "type":  "sound",
+                      "size":  48262,
+                      "sha256":  "D32536E3EBAAFE919B87CFB5952A9E4F4B4B482ADB31B82CA66CAAE9093B68AB"
+                  },
+                  {
+                      "alias":  "boostAuto",
+                      "path":  "res/audio/boostAuto.ogg",
+                      "source":  "apk_decoded/assets/boostAuto.ogg",
+                      "type":  "sound",
+                      "size":  35109,
+                      "sha256":  "F3559008937C6B91011CD7E9ED7B3A17B6990C3740C3EB62AC9DAF6ACAFBE3B5"
+                  },
+                  {
+                      "alias":  "boostGem",
+                      "path":  "res/audio/boostGem.ogg",
+                      "source":  "apk_decoded/assets/boostGem.ogg",
+                      "type":  "sound",
+                      "size":  47788,
+                      "sha256":  "9C69B4715574D36F53F8B5BCD949CC468400B0EB1BBDEADF938C8F38A6877969"
+                  },
+                  {
+                      "alias":  "build",
+                      "path":  "res/audio/build.ogg",
+                      "source":  "apk_decoded/assets/build.ogg",
+                      "type":  "sound",
+                      "size":  24303,
+                      "sha256":  "470EB7561AB0844E6A6E8801CC07B37C06F82F250C27F430692A71B4E381F8A7"
+                  },
+                  {
+                      "alias":  "carArrive",
+                      "path":  "res/audio/carArrive.ogg",
+                      "source":  "apk_decoded/assets/carArrive.ogg",
+                      "type":  "sound",
+                      "size":  25005,
+                      "sha256":  "22A2407E1BC09A6E0094F0677D5DAAFEE0416FFA7B8ED22E98CEF06B282EB1BB"
+                  },
+                  {
+                      "alias":  "carLeave",
+                      "path":  "res/audio/carLeave.ogg",
+                      "source":  "apk_decoded/assets/carLeave.ogg",
+                      "type":  "sound",
+                      "size":  25019,
+                      "sha256":  "6F318B2CCBA25159D5ABECC08CCF1E3EC55FC2EBEAA1F2ACA1B54FE6547AF07F"
+                  },
+                  {
+                      "alias":  "cashRegister",
+                      "path":  "res/audio/cashRegister.ogg",
+                      "source":  "apk_decoded/assets/cashRegister.ogg",
+                      "type":  "sound",
+                      "size":  20215,
+                      "sha256":  "C3595308AEDDFA0EC80703D3184C2CAA170B180675ACC729C1419D66B164D811"
+                  },
+                  {
+                      "alias":  "chicken",
+                      "path":  "res/audio/chicken.ogg",
+                      "source":  "apk_decoded/assets/chicken.ogg",
+                      "type":  "sound",
+                      "size":  10164,
+                      "sha256":  "F7B1E1D51C73B3A997F223BE7B6B50E2B7BDDBF5B07091724A03F9AF082163BA"
+                  },
+                  {
+                      "alias":  "clean",
+                      "path":  "res/audio/clean.ogg",
+                      "source":  "apk_decoded/assets/clean.ogg",
+                      "type":  "sound",
+                      "size":  68813,
+                      "sha256":  "537F76121B99C5B92AC489A53F35521B997B331F210D852B1C9AC8089B9A8A09"
+                  },
+                  {
+                      "alias":  "click1",
+                      "path":  "res/audio/click1.ogg",
+                      "source":  "apk_decoded/assets/click1.ogg",
+                      "type":  "sound",
+                      "size":  12116,
+                      "sha256":  "04F8F0F84D89DE32ACECBF6F03CDE5A781B87D06182F23C9ED052661A419E130"
+                  },
+                  {
+                      "alias":  "click2",
+                      "path":  "res/audio/click2.ogg",
+                      "source":  "apk_decoded/assets/click2.ogg",
+                      "type":  "sound",
+                      "size":  12156,
+                      "sha256":  "4B7018D33603BCBC720B17A8C9E12A361257FBFF75E780290D7F0C593A6FC89C"
+                  },
+                  {
+                      "alias":  "customize",
+                      "path":  "res/audio/customize.ogg",
+                      "source":  "apk_decoded/assets/customize.ogg",
+                      "type":  "sound",
+                      "size":  20256,
+                      "sha256":  "7614F82AFBF4AEF8FFCB7E1237C8189AB67D69194B3D7D2CFC2C1DB9CEFE03D1"
+                  },
+                  {
+                      "alias":  "door",
+                      "path":  "res/audio/door.ogg",
+                      "source":  "apk_decoded/assets/door.ogg",
+                      "type":  "sound",
+                      "size":  14968,
+                      "sha256":  "9DE204C175872D13ED753C071EFFB11015238BD7ADCF0A71690C045E75E96CFC"
+                  },
+                  {
+                      "alias":  "drag",
+                      "path":  "res/audio/drag.ogg",
+                      "source":  "apk_decoded/assets/drag.ogg",
+                      "type":  "sound",
+                      "size":  20198,
+                      "sha256":  "4236580311EFDC42A76136F27CDA2B2F9D672E975761C30A9700C99E62C15553"
+                  },
+                  {
+                      "alias":  "explode",
+                      "path":  "res/audio/explode.ogg",
+                      "source":  "apk_decoded/assets/explode.ogg",
+                      "type":  "sound",
+                      "size":  36397,
+                      "sha256":  "1B80566E1504BBDE17B5EC9B27FC55BBA069D92B78F204162D38B747A319E288"
+                  },
+                  {
+                      "alias":  "gem",
+                      "path":  "res/audio/gem.ogg",
+                      "source":  "apk_decoded/assets/gem.ogg",
+                      "type":  "sound",
+                      "size":  36521,
+                      "sha256":  "056924D884E505285FDCA49C2A6162D62A012BAB1EDFCCFE48815BAEED5FB2A4"
+                  },
+                  {
+                      "alias":  "gemUsed",
+                      "path":  "res/audio/gemUsed.ogg",
+                      "source":  "apk_decoded/assets/gemUsed.ogg",
+                      "type":  "sound",
+                      "size":  36447,
+                      "sha256":  "3CA6290D41AE53147A63FFF2237B5D3474CA7CB2863BC51B7ABEAF61CB2DF2B2"
+                  },
+                  {
+                      "alias":  "giftOpen",
+                      "path":  "res/audio/giftOpen.ogg",
+                      "source":  "apk_decoded/assets/giftOpen.ogg",
+                      "type":  "sound",
+                      "size":  38194,
+                      "sha256":  "5BE0FB04254F6396627BD801379171FF760B967CA1FD583E52E9ACF2F8AA7915"
+                  },
+                  {
+                      "alias":  "giftPreOpen",
+                      "path":  "res/audio/giftPreOpen.ogg",
+                      "source":  "apk_decoded/assets/giftPreOpen.ogg",
+                      "type":  "sound",
+                      "size":  40045,
+                      "sha256":  "6F624AC7C944036F1BF205A4452B4AF8F18FFFF7B3B9C4FC2BC534A258E52D02"
+                  },
+                  {
+                      "alias":  "gold",
+                      "path":  "res/audio/gold.ogg",
+                      "source":  "apk_decoded/assets/gold.ogg",
+                      "type":  "sound",
+                      "size":  10364,
+                      "sha256":  "262500164F12F29C936268384B2DA121A4E8A1FFBE8F858613DB4BA66E498333"
+                  },
+                  {
+                      "alias":  "happy",
+                      "path":  "res/audio/happy.ogg",
+                      "source":  "apk_decoded/assets/happy.ogg",
+                      "type":  "sound",
+                      "size":  13464,
+                      "sha256":  "8C69C9B15B22B8AFC1866867FB2BC326B2E79A9F8B86D4C5B7F0C80FE42134A6"
+                  },
+                  {
+                      "alias":  "hchain1",
+                      "path":  "res/audio/hchain1.ogg",
+                      "source":  "apk_decoded/assets/hchain1.ogg",
+                      "type":  "sound",
+                      "size":  12414,
+                      "sha256":  "704FD44FBB1FD0FA28AB7705027A1ED8F4A784A5EEC6D24D4E458EF175E9204C"
+                  },
+                  {
+                      "alias":  "hchain2",
+                      "path":  "res/audio/hchain2.ogg",
+                      "source":  "apk_decoded/assets/hchain2.ogg",
+                      "type":  "sound",
+                      "size":  12354,
+                      "sha256":  "FC3D366A459C7612861DC19532B6073EC1AFF8EEB76398FAAC14911613EF1B42"
+                  },
+                  {
+                      "alias":  "hchain3",
+                      "path":  "res/audio/hchain3.ogg",
+                      "source":  "apk_decoded/assets/hchain3.ogg",
+                      "type":  "sound",
+                      "size":  12390,
+                      "sha256":  "3A39536044CF4B8953017B97B128FE6B75CC4211E3E9B2CB7593AD02CD0FA875"
+                  },
+                  {
+                      "alias":  "hchain4",
+                      "path":  "res/audio/hchain4.ogg",
+                      "source":  "apk_decoded/assets/hchain4.ogg",
+                      "type":  "sound",
+                      "size":  12462,
+                      "sha256":  "1912BEFB471E7462389F366615E76CD8A46CC9B5DD788E22CBCF8AA051A6828A"
+                  },
+                  {
+                      "alias":  "hchain5",
+                      "path":  "res/audio/hchain5.ogg",
+                      "source":  "apk_decoded/assets/hchain5.ogg",
+                      "type":  "sound",
+                      "size":  12295,
+                      "sha256":  "ECDC0675F93199024F542ED3D9F1E3D9718AE91148D6F3B7FF9FD0CAB5D4C97E"
+                  },
+                  {
+                      "alias":  "hchain6",
+                      "path":  "res/audio/hchain6.ogg",
+                      "source":  "apk_decoded/assets/hchain6.ogg",
+                      "type":  "sound",
+                      "size":  12349,
+                      "sha256":  "B405AEC28BBED99DA68315E4D539CC19FE0CE5A99FA58AA97F150B8C8CD299E8"
+                  },
+                  {
+                      "alias":  "hchain7",
+                      "path":  "res/audio/hchain7.ogg",
+                      "source":  "apk_decoded/assets/hchain7.ogg",
+                      "type":  "sound",
+                      "size":  12157,
+                      "sha256":  "85A1E87AA9D3A3994F2B3032C5A06ADFDA13EFE6CC1617359893F7CE87D21BC0"
+                  },
+                  {
+                      "alias":  "hchain8",
+                      "path":  "res/audio/hchain8.ogg",
+                      "source":  "apk_decoded/assets/hchain8.ogg",
+                      "type":  "sound",
+                      "size":  12400,
+                      "sha256":  "89F58C5C844658E458D6AA5016D6A6D9F62CDF3354151C0930D9483DECFDCD92"
+                  },
+                  {
+                      "alias":  "hchain9",
+                      "path":  "res/audio/hchain9.ogg",
+                      "source":  "apk_decoded/assets/hchain9.ogg",
+                      "type":  "sound",
+                      "size":  12272,
+                      "sha256":  "043F10A6F7C044FB070E4C74C5F15316392C46E3A185414BB3D136AA38D11766"
+                  },
+                  {
+                      "alias":  "hchainBase",
+                      "path":  "res/audio/hchainBase.ogg",
+                      "source":  "apk_decoded/assets/hchainBase.ogg",
+                      "type":  "sound",
+                      "size":  12014,
+                      "sha256":  "053060EC530898BA0C408F44D02277FBFC6F9E2927EBF273ED0AA8F1371036EE"
+                  },
+                  {
+                      "alias":  "inbox",
+                      "path":  "res/audio/inbox.ogg",
+                      "source":  "apk_decoded/assets/inbox.ogg",
+                      "type":  "sound",
+                      "size":  10894,
+                      "sha256":  "B0C41E4BEA96C7E3510D60558853AD39590DFFA11E7A7AC1A3EFA489F8C2512A"
+                  },
+                  {
+                      "alias":  "inspector1",
+                      "path":  "res/audio/inspector1.ogg",
+                      "source":  "apk_decoded/assets/inspector1.ogg",
+                      "type":  "sound",
+                      "size":  23371,
+                      "sha256":  "5EA6923C62DE49CB422047C360B4B772A93A1A9E019B8459BEF5C01389B563C9"
+                  },
+                  {
+                      "alias":  "inspector2",
+                      "path":  "res/audio/inspector2.ogg",
+                      "source":  "apk_decoded/assets/inspector2.ogg",
+                      "type":  "sound",
+                      "size":  23732,
+                      "sha256":  "0B146EEDEDE031DF2E176237912240D27AF661504C7562C1DD54DEC75A2E7EDE"
+                  },
+                  {
+                      "alias":  "inspector3",
+                      "path":  "res/audio/inspector3.ogg",
+                      "source":  "apk_decoded/assets/inspector3.ogg",
+                      "type":  "sound",
+                      "size":  23456,
+                      "sha256":  "5CFA7D9B076C4BB381D6059E0D358DA83A4D7B72A102045A0E27B6A08C9C80F0"
+                  },
+                  {
+                      "alias":  "item",
+                      "path":  "res/audio/item.ogg",
+                      "source":  "apk_decoded/assets/item.ogg",
+                      "type":  "sound",
+                      "size":  19372,
+                      "sha256":  "9F8F1A14CF432318F24B333E7EEA87CDBAC83949F9B7A3111B7B65080DA9DA6D"
+                  },
+                  {
+                      "alias":  "laundry",
+                      "path":  "res/audio/laundry.ogg",
+                      "source":  "apk_decoded/assets/laundry.ogg",
+                      "type":  "sound",
+                      "size":  20259,
+                      "sha256":  "B6F24F1D465C32B2BC1C93D2C4018082ECFBF8C6810797A2971B4B609E78F24F"
+                  },
+                  {
+                      "alias":  "levelUp",
+                      "path":  "res/audio/levelUp.ogg",
+                      "source":  "apk_decoded/assets/levelUp.ogg",
+                      "type":  "sound",
+                      "size":  28269,
+                      "sha256":  "56BC0E0F65823F3EF6ABEA22280247BFBC843E49411B4C61171639A6062AFADE"
+                  },
+                  {
+                      "alias":  "love",
+                      "path":  "res/audio/love.ogg",
+                      "source":  "apk_decoded/assets/love.ogg",
+                      "type":  "sound",
+                      "size":  8654,
+                      "sha256":  "998703F92F04AF74DCF17BE27985B016B9246ABB63466648057F9A5471DEA4EA"
+                  },
+                  {
+                      "alias":  "music_intro",
+                      "path":  "res/audio/music_intro.ogg",
+                      "source":  "apk_decoded/assets/music_intro.ogg",
+                      "type":  "music",
+                      "size":  654561,
+                      "sha256":  "6127AE0564C8DFD2AAD80498D0A9817351F131D0E80782593E17AA4B35936727"
+                  },
+                  {
+                      "alias":  "music_radio1",
+                      "path":  "res/audio/music_radio1.ogg",
+                      "source":  "apk_decoded/assets/music_radio1.ogg",
+                      "type":  "music",
+                      "size":  1502438,
+                      "sha256":  "C3089D4F5158DBBFDB239224BC94B532B77044C9B12CCBFFDEEDA4B4C94BB07A"
+                  },
+                  {
+                      "alias":  "music_radio2",
+                      "path":  "res/audio/music_radio2.ogg",
+                      "source":  "apk_decoded/assets/music_radio2.ogg",
+                      "type":  "music",
+                      "size":  1420314,
+                      "sha256":  "A120A16366FEEDDA638EFE7748367C8B3F2F4EE7A8B2AA418E8E2B7394E370DD"
+                  },
+                  {
+                      "alias":  "music_radio3",
+                      "path":  "res/audio/music_radio3.ogg",
+                      "source":  "apk_decoded/assets/music_radio3.ogg",
+                      "type":  "music",
+                      "size":  868305,
+                      "sha256":  "1A15996589646A3BF7539CF735C6F18648C60C520316EA40CDBD440A23925FDB"
+                  },
+                  {
+                      "alias":  "pop",
+                      "path":  "res/audio/pop.ogg",
+                      "source":  "apk_decoded/assets/pop.ogg",
+                      "type":  "sound",
+                      "size":  5214,
+                      "sha256":  "6570EFAF76B8996E71E959513BD4E6EB86BCC32B0AF6949BF6D7B60BC1635D98"
+                  },
+                  {
+                      "alias":  "quest",
+                      "path":  "res/audio/quest.ogg",
+                      "source":  "apk_decoded/assets/quest.ogg",
+                      "type":  "sound",
+                      "size":  18752,
+                      "sha256":  "ED50A01E4B22E86BE8742BE6E72938DA6926925524E8D9FFBA42524733E1F1F9"
+                  },
+                  {
+                      "alias":  "questComplete1",
+                      "path":  "res/audio/questComplete1.ogg",
+                      "source":  "apk_decoded/assets/questComplete1.ogg",
+                      "type":  "sound",
+                      "size":  22134,
+                      "sha256":  "4525D24179703594EEC33E9C06724519820C082666897B54F8E6413BB22C2CD5"
+                  },
+                  {
+                      "alias":  "questComplete2",
+                      "path":  "res/audio/questComplete2.ogg",
+                      "source":  "apk_decoded/assets/questComplete2.ogg",
+                      "type":  "sound",
+                      "size":  18592,
+                      "sha256":  "C940815E087E33212C81D2B3D2C3EE8420A71DE1F581383C345F5DEAE6D2861B"
+                  },
+                  {
+                      "alias":  "questComplete3",
+                      "path":  "res/audio/questComplete3.ogg",
+                      "source":  "apk_decoded/assets/questComplete3.ogg",
+                      "type":  "sound",
+                      "size":  18967,
+                      "sha256":  "4520FF97C8553A1443BE4EE708241D7A35D632AD19D57DCA2656CBD692409048"
+                  },
+                  {
+                      "alias":  "recycle",
+                      "path":  "res/audio/recycle.ogg",
+                      "source":  "apk_decoded/assets/recycle.ogg",
+                      "type":  "sound",
+                      "size":  36420,
+                      "sha256":  "D858E30B3DA64460D3E7BBB1702EB68B64BB03B14BFC6915B3CF5BE98F40F148"
+                  },
+                  {
+                      "alias":  "sleep1",
+                      "path":  "res/audio/sleep1.ogg",
+                      "source":  "apk_decoded/assets/sleep1.ogg",
+                      "type":  "sound",
+                      "size":  26995,
+                      "sha256":  "09E80F8E7A6EFFB2E838060C87C379DAA99F7925A3BD32F630B93B19FC47408D"
+                  },
+                  {
+                      "alias":  "sleep2",
+                      "path":  "res/audio/sleep2.ogg",
+                      "source":  "apk_decoded/assets/sleep2.ogg",
+                      "type":  "sound",
+                      "size":  26875,
+                      "sha256":  "251FA31268705D677DB8C8202AC680452FA21ADCAD67A7E7943FB2192B6D5DB3"
+                  },
+                  {
+                      "alias":  "slide1",
+                      "path":  "res/audio/slide1.ogg",
+                      "source":  "apk_decoded/assets/slide1.ogg",
+                      "type":  "sound",
+                      "size":  7817,
+                      "sha256":  "EF97F9A5DC24E0FD7E1520B33FE5D788164E6734D111D57672B3389FD44E5F8D"
+                  },
+                  {
+                      "alias":  "slide2",
+                      "path":  "res/audio/slide2.ogg",
+                      "source":  "apk_decoded/assets/slide2.ogg",
+                      "type":  "sound",
+                      "size":  8149,
+                      "sha256":  "A6F0942E80EA96264FA6F532255DE30853064BBCAC6089B500F9BED1114AE6CC"
+                  },
+                  {
+                      "alias":  "splash",
+                      "path":  "res/audio/splash.ogg",
+                      "source":  "apk_decoded/assets/splash.ogg",
+                      "type":  "sound",
+                      "size":  16282,
+                      "sha256":  "7D8DED5C7EC75716B032AF4A6FE6EB794DE19E59120E1C1552308EEC849D076A"
+                  },
+                  {
+                      "alias":  "theft",
+                      "path":  "res/audio/theft.ogg",
+                      "source":  "apk_decoded/assets/theft.ogg",
+                      "type":  "sound",
+                      "size":  15210,
+                      "sha256":  "CEB47E52D90FFFA45D12DFC4BEA47AF3DE1DEBD2E59F8BA62DBB73F52FA3F385"
+                  },
+                  {
+                      "alias":  "trash",
+                      "path":  "res/audio/trash.ogg",
+                      "source":  "apk_decoded/assets/trash.ogg",
+                      "type":  "sound",
+                      "size":  30467,
+                      "sha256":  "B524A5D6701BF783E1FA39FE439DF6623F7F29D37852887BC7B05A584BEF157E"
+                  },
+                  {
+                      "alias":  "upgrade",
+                      "path":  "res/audio/upgrade.ogg",
+                      "source":  "apk_decoded/assets/upgrade.ogg",
+                      "type":  "sound",
+                      "size":  25041,
+                      "sha256":  "8BE8D385EF7D7A2924C36D0BA11527BF5AF8DB746825719EB7EC4937981C821D"
+                  },
+                  {
+                      "alias":  "validate",
+                      "path":  "res/audio/validate.ogg",
+                      "source":  "apk_decoded/assets/validate.ogg",
+                      "type":  "sound",
+                      "size":  20211,
+                      "sha256":  "88A70C7B3EC8814A20E50D80378CC8BF56F496A7ED11D9E5B0AD5F8B72BDCA16"
+                  },
+                  {
+                      "alias":  "xp",
+                      "path":  "res/audio/xp.ogg",
+                      "source":  "apk_decoded/assets/xp.ogg",
+                      "type":  "sound",
+                      "size":  20217,
+                      "sha256":  "CA64070D5FCC3D16C3EA50D6C22DB444740DE7F4D8C8E825ABBCB4FC71A2F4D2"
+                  }
+              ],
+    "fonts":  [
+                  {
+                      "alias":  "small",
+                      "path":  "res/font/Gnuolane-Reg.ttf",
+                      "source":  "apk_decoded/assets/assets/fonts/Gnuolane-Reg.ttf",
+                      "size":  90148,
+                      "sha256":  "3AFE5B015C84DD599C0161481FD1DE2CFF7AB19D91F99E57CF037512D4457EE8"
+                  },
+                  {
+                      "alias":  "large",
+                      "path":  "res/font/Cicle_Gordita.ttf",
+                      "source":  "apk_decoded/assets/assets/fonts/Cicle_Gordita.ttf",
+                      "size":  37884,
+                      "sha256":  "32D365D16C956856B041363F75B38AF2866CF680B205DD350911A8992E04D7EB"
+                  },
+                  {
+                      "alias":  "roof",
+                      "path":  "res/font/Budmo-jiggler.ttf",
+                      "source":  "apk_decoded/assets/assets/fonts/Budmo-jiggler.ttf",
+                      "size":  78492,
+                      "sha256":  "D808E9F7BD5044871275D9E82E66796CB5BA0C096CC082C264436CD05950E861"
+                  },
+                  {
+                      "alias":  "ubuntu",
+                      "path":  "res/font/Ubuntu.ttf",
+                      "source":  "apk_decoded/assets/assets/Ubuntu.ttf",
+                      "size":  353824,
+                      "sha256":  "FF6C85B5B809994E8F4A24027DB9D6D64505001B0CB2FA7176AC3377E94A6E4F"
+                  }
+              ],
+    "languages":  [
+                      {
+                          "alias":  "de",
+                          "path":  "res/lang/de.mo",
+                          "source":  "legacy/client/lang/de.mo",
+                          "size":  75810,
+                          "sha256":  "FA6312D14A9C78AE9B59057A5E2CB96995865AF66364B7F18B58890F7453171A"
+                      },
+                      {
+                          "alias":  "en",
+                          "path":  "res/lang/en.mo",
+                          "source":  "legacy/client/lang/en.mo",
+                          "size":  73047,
+                          "sha256":  "0D898818F6BF1BAEBF6A3FA1DF569AD5BD94BAA7E6E105CE9CD01D244C146050"
+                      },
+                      {
+                          "alias":  "es",
+                          "path":  "res/lang/es.mo",
+                          "source":  "legacy/client/lang/es.mo",
+                          "size":  76330,
+                          "sha256":  "817E272D9B08F6B300F19043A3F6784398C6CF537DCAB63508BFE59C81B44EFF"
+                      },
+                      {
+                          "alias":  "fr",
+                          "path":  "res/lang/fr.mo",
+                          "source":  "legacy/client/lang/fr.mo",
+                          "size":  79943,
+                          "sha256":  "A88C7B21E9DD2B07003171F59D677C2BF34A68E91959F399996758A1F42C88EA"
+                      },
+                      {
+                          "alias":  "it",
+                          "path":  "res/lang/it.mo",
+                          "source":  "legacy/client/lang/it.mo",
+                          "size":  76080,
+                          "sha256":  "5D185412946C211E3FCD380AC81446E01767F0E8466F3C797292BFA3EFDFF127"
+                      },
+                      {
+                          "alias":  "pt",
+                          "path":  "res/lang/pt.mo",
+                          "source":  "legacy/client/lang/pt.mo",
+                          "size":  75347,
+                          "sha256":  "3CF1E8578AF89082D1FDC4AB2A80D4F7CE5407504091FE49B0F19C6DF4EC06B2"
+                      }
+                  ],
+    "files":  [
+                  {
+                      "path":  "res/atlas/bgAssets.hd.png",
+                      "category":  "atlas",
+                      "alias":  "bgAssets.hd.png",
+                      "source":  "legacy/client/assets/bgAssets.hd.png",
+                      "sha256":  "73606444E2A9F07FD1643508CE8620155751011D349C6BD23094F0A867D6811A",
+                      "size":  339783,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/bgAssets.hd.xml",
+                      "category":  "atlas",
+                      "alias":  "bgAssets.hd.xml",
+                      "source":  "legacy/client/assets/bgAssets.hd.xml",
+                      "sha256":  "FF5017B03AE463897F3AA806EAB8826DB9931A69C8C6C16401CC5F49EC0B50C4",
+                      "size":  4531,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/custo0.hd.png",
+                      "category":  "atlas",
+                      "alias":  "custo0.hd.png",
+                      "source":  "legacy/client/assets/custo0.hd.png",
+                      "sha256":  "CFC741400CBA0555CD4A720060F2AB2A1D208E9560023966669BE0D9C0E19389",
+                      "size":  1146434,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/custo0.hd.xml",
+                      "category":  "atlas",
+                      "alias":  "custo0.hd.xml",
+                      "source":  "legacy/client/assets/custo0.hd.xml",
+                      "sha256":  "BE2F12D1C2400F91780002008E1AD46B2CB8254E19F83BE3974DFAB841DD792A",
+                      "size":  19466,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/directTextures/introCity.png",
+                      "category":  "atlas",
+                      "alias":  "direct_city",
+                      "source":  "legacy/client/assets/directTextures/introCity.png",
+                      "sha256":  "A463192068324421EE60E093AF4416D81EF87E5CFD55DD43742F43BEC6B5D0C6",
+                      "size":  200482,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/directTextures/paris.png",
+                      "category":  "atlas",
+                      "alias":  "direct_paris",
+                      "source":  "legacy/client/assets/directTextures/paris.png",
+                      "sha256":  "ADF51069503CA1D865E09362DDF6292332C009CCE5DF38FCB4440E67E251D43B",
+                      "size":  302630,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/intro.png",
+                      "category":  "atlas",
+                      "alias":  "intro.png",
+                      "source":  "legacy/client/assets/intro.png",
+                      "sha256":  "C56C19DBBFA392657EEFC7865BA44C285973CC97467DAE22AC63DD5DFB0B9DF0",
+                      "size":  453987,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/intro.xml",
+                      "category":  "atlas",
+                      "alias":  "intro.xml",
+                      "source":  "legacy/client/assets/intro.xml",
+                      "sha256":  "0A4FC242E15DB8B7E25329103E90EA701158B6DAE7106A940E3618DC8AD1DD5A",
+                      "size":  2616,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/monsters0.hd.png",
+                      "category":  "atlas",
+                      "alias":  "monsters0.hd.png",
+                      "source":  "legacy/client/assets/monsters0.hd.png",
+                      "sha256":  "304A9EB988AAFF6A5FB86026E1B60CA902BCC0C50DBBE162F5228951D2916465",
+                      "size":  2573865,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/monsters0.hd.xml",
+                      "category":  "atlas",
+                      "alias":  "monsters0.hd.xml",
+                      "source":  "legacy/client/assets/monsters0.hd.xml",
+                      "sha256":  "6E2D44877A8BCA9E4E3772DD5325977C1B2F91F0856B9DCAFBE948B411E1F5EF",
+                      "size":  48102,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/monsters1.hd.png",
+                      "category":  "atlas",
+                      "alias":  "monsters1.hd.png",
+                      "source":  "legacy/client/assets/monsters1.hd.png",
+                      "sha256":  "292435CE01865911CB475CAF03D8681A1FAE317F0286E8B6A49832183F11DAF4",
+                      "size":  1434495,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/monsters1.hd.xml",
+                      "category":  "atlas",
+                      "alias":  "monsters1.hd.xml",
+                      "source":  "legacy/client/assets/monsters1.hd.xml",
+                      "sha256":  "DBF62A8E574269D686A0B4CE641971D86437B72D457B45BC9C8CF006801F67ED",
+                      "size":  21959,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/monsters2.hd.png",
+                      "category":  "atlas",
+                      "alias":  "monsters2.hd.png",
+                      "source":  "legacy/client/assets/monsters2.hd.png",
+                      "sha256":  "4E8F4FC56039C82B2453387E07763E57534CF05E5663B8473A9E2E4E0A3D79BC",
+                      "size":  1351031,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/monsters2.hd.xml",
+                      "category":  "atlas",
+                      "alias":  "monsters2.hd.xml",
+                      "source":  "legacy/client/assets/monsters2.hd.xml",
+                      "sha256":  "1A4DAC3B93683253AE21F2E1736FC472836BF86A9D9F67C0B715950CCF6FC583",
+                      "size":  22957,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/preloader.png",
+                      "category":  "atlas",
+                      "alias":  "preloader.png",
+                      "source":  "legacy/client/assets/preloader.png",
+                      "sha256":  "CBFE4F9E2AFF51022937E3040A27D87B6A9C99EE22D62293DF3C6E08F89E8289",
+                      "size":  229461,
+                      "width":  1024,
+                      "height":  1024
+                  },
+                  {
+                      "path":  "res/atlas/preloader.xml",
+                      "category":  "atlas",
+                      "alias":  "preloader.xml",
+                      "source":  "legacy/client/assets/preloader.xml",
+                      "sha256":  "4010A63DD10112D11AF75FDBB044A33AFD2965C9DF4D1D0793883DBB1388375A",
+                      "size":  5525,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/rooms0.png",
+                      "category":  "atlas",
+                      "alias":  "rooms0.png",
+                      "source":  "legacy/client/assets/rooms0.png",
+                      "sha256":  "AE559C2BC8B8B1256251B2801872F5278CBC0882EDB009BF4257177A42F8FD8F",
+                      "size":  2236516,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/rooms0.xml",
+                      "category":  "atlas",
+                      "alias":  "rooms0.xml",
+                      "source":  "legacy/client/assets/rooms0.xml",
+                      "sha256":  "25104CBEEF0B2300A61009BCB9E0965EFD100026AD4D46DBC101394B7C141AC9",
+                      "size":  1806,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/tilesheet0.png",
+                      "category":  "atlas",
+                      "alias":  "tilesheet0.png",
+                      "source":  "legacy/client/assets/tilesheet0.png",
+                      "sha256":  "67DD6ACDB6603ED380156C0F8EA98D4FC9E03D228AFC6A73C3FBE83758A9D9B3",
+                      "size":  2701049,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/tilesheet0.xml",
+                      "category":  "atlas",
+                      "alias":  "tilesheet0.xml",
+                      "source":  "legacy/client/assets/tilesheet0.xml",
+                      "sha256":  "87925FE94455D8D479F4D4B44880CDEF1F2FA5BD1700448F3CE41B47D6B3FF6E",
+                      "size":  56729,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/tilesheet1.png",
+                      "category":  "atlas",
+                      "alias":  "tilesheet1.png",
+                      "source":  "legacy/client/assets/tilesheet1.png",
+                      "sha256":  "F5C2D518CE94E34AA2418B14C06A93C59D4C7F759F8A0DDEEBAFA65280DB67EC",
+                      "size":  611818,
+                      "width":  2048,
+                      "height":  2048
+                  },
+                  {
+                      "path":  "res/atlas/tilesheet1.xml",
+                      "category":  "atlas",
+                      "alias":  "tilesheet1.xml",
+                      "source":  "legacy/client/assets/tilesheet1.xml",
+                      "sha256":  "599DCD1E8C64509A281D7028CF1DC54B9FDDB336575A4500DE82148EE560D6B6",
+                      "size":  3642,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/atlas/titleLogoMask.png",
+                      "category":  "atlas",
+                      "alias":  "titleLogoMask",
+                      "source":  "legacy/client/assets/titleLogoMask.png",
+                      "sha256":  "1CD0495B04824B5FDB4E20A74BA357BE81A41F7D6EB1A8D8A08F11A766E2F348",
+                      "size":  17851,
+                      "width":  640,
+                      "height":  200
+                  },
+                  {
+                      "path":  "res/audio/_empty.ogg",
+                      "category":  "audio",
+                      "alias":  "_empty",
+                      "source":  "apk_decoded/assets/_empty.ogg",
+                      "sha256":  "5B102A8B49B7AEF38ADA2F645BA6CB4B2474C195EDE24C47BDA899F64541BAD7",
+                      "size":  7583,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_bird.ogg",
+                      "category":  "audio",
+                      "alias":  "a_bird",
+                      "source":  "apk_decoded/assets/a_bird.ogg",
+                      "sha256":  "C7842E8307D2CD79554E9A34817296C8D528C9AA54597595DEA9973ADE590835",
+                      "size":  65785,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_car1.ogg",
+                      "category":  "audio",
+                      "alias":  "a_car1",
+                      "source":  "apk_decoded/assets/a_car1.ogg",
+                      "sha256":  "64286E3FE4DFC982F99EA5C7D4E5C419EEA8CFE48286C6497145FBA05BF3A02A",
+                      "size":  86566,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_car2.ogg",
+                      "category":  "audio",
+                      "alias":  "a_car2",
+                      "source":  "apk_decoded/assets/a_car2.ogg",
+                      "sha256":  "79BC30D4A41C722A9A5CCC1627F557C5C1E919D878A5039389B48CB2990CB6D3",
+                      "size":  45391,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_car3.ogg",
+                      "category":  "audio",
+                      "alias":  "a_car3",
+                      "source":  "apk_decoded/assets/a_car3.ogg",
+                      "sha256":  "38984F1C03D54F3F75F7A5E42D84A6683896047F407036F33496AD8C9EF5EFE7",
+                      "size":  70040,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_car4.ogg",
+                      "category":  "audio",
+                      "alias":  "a_car4",
+                      "source":  "apk_decoded/assets/a_car4.ogg",
+                      "sha256":  "D7A03FE63CCED34359348DD7838FA781B5786370050723214EB61A1C3C15CEC6",
+                      "size":  94978,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_car5.ogg",
+                      "category":  "audio",
+                      "alias":  "a_car5",
+                      "source":  "apk_decoded/assets/a_car5.ogg",
+                      "sha256":  "FEABB0316EBF8059E6DA5B1415C7084BCA38A78056A654D1E9E41A161CDFFDE8",
+                      "size":  45138,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_cat1.ogg",
+                      "category":  "audio",
+                      "alias":  "a_cat1",
+                      "source":  "apk_decoded/assets/a_cat1.ogg",
+                      "sha256":  "3D3D26D7B92DE0A1F217CBAE21622BCFCBC093C23E345AADDCAB7AE436ED948E",
+                      "size":  11594,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_cat2.ogg",
+                      "category":  "audio",
+                      "alias":  "a_cat2",
+                      "source":  "apk_decoded/assets/a_cat2.ogg",
+                      "sha256":  "DC0D973C423F9CC8B15941B353DF19BE8AD7933A469182AB12B1CC5EE4D0BB9F",
+                      "size":  11227,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_dog.ogg",
+                      "category":  "audio",
+                      "alias":  "a_dog",
+                      "source":  "apk_decoded/assets/a_dog.ogg",
+                      "sha256":  "ACEB7CBD001BA50C930721B3B8F8C77D235D0928EE260EDCD7DA10937BE20883",
+                      "size":  12246,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_horn1.ogg",
+                      "category":  "audio",
+                      "alias":  "a_horn1",
+                      "source":  "apk_decoded/assets/a_horn1.ogg",
+                      "sha256":  "9BA57029FCB18E076B5C4B819E278B1837CDD4D4A13A4CF79DE71A44FC59CB8C",
+                      "size":  11735,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_horn2.ogg",
+                      "category":  "audio",
+                      "alias":  "a_horn2",
+                      "source":  "apk_decoded/assets/a_horn2.ogg",
+                      "sha256":  "89210E0492AC9FD05A3511B297E7C4AF2D45FC89F032F43B9E07F62867D49C72",
+                      "size":  11144,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_horn3.ogg",
+                      "category":  "audio",
+                      "alias":  "a_horn3",
+                      "source":  "apk_decoded/assets/a_horn3.ogg",
+                      "sha256":  "4C2A4129F3E01C275E9042A208403623EFEC56179C550970AA27BB9D3A8188EE",
+                      "size":  8100,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_horn4.ogg",
+                      "category":  "audio",
+                      "alias":  "a_horn4",
+                      "source":  "apk_decoded/assets/a_horn4.ogg",
+                      "sha256":  "41F608BCFEE70D654953C8277AAE1580130AA6E599C4CB6872DE80400A911A3F",
+                      "size":  12095,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_howl1.ogg",
+                      "category":  "audio",
+                      "alias":  "a_howl1",
+                      "source":  "apk_decoded/assets/a_howl1.ogg",
+                      "sha256":  "8C5E410ECC605B4E18D96DD2070F77B340D43F7B5F9B0C6997DE0855DE6188B6",
+                      "size":  20464,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_howl2.ogg",
+                      "category":  "audio",
+                      "alias":  "a_howl2",
+                      "source":  "apk_decoded/assets/a_howl2.ogg",
+                      "sha256":  "11DC29536C11ADEBA0D50F9EA9A8060AA9EFA5982F68AD471E0093B0DDB3D6F9",
+                      "size":  20507,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_howl3.ogg",
+                      "category":  "audio",
+                      "alias":  "a_howl3",
+                      "source":  "apk_decoded/assets/a_howl3.ogg",
+                      "sha256":  "64BCF28EFABC644A511421E7EC8B1BD18DD4CDC0088F5A0526976FC519510A95",
+                      "size":  16062,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_howl4.ogg",
+                      "category":  "audio",
+                      "alias":  "a_howl4",
+                      "source":  "apk_decoded/assets/a_howl4.ogg",
+                      "sha256":  "074595ACA4FA29097F1E26FE80330D9592C74EC30EBAB6DC59CF6EC388C30359",
+                      "size":  14767,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/a_wings.ogg",
+                      "category":  "audio",
+                      "alias":  "a_wings",
+                      "source":  "apk_decoded/assets/a_wings.ogg",
+                      "sha256":  "0A9B1A9301CAD8CA43D75B370D7073103CE1B5217AC3115796F7C36A3D735625",
+                      "size":  20584,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/ambiant.ogg",
+                      "category":  "audio",
+                      "alias":  "ambiant",
+                      "source":  "apk_decoded/assets/ambiant.ogg",
+                      "sha256":  "FD693A54144D1B6527444EF524879C2AF7E05A7E6B303031E25495B1BDD3BC30",
+                      "size":  2399463,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/boost1.ogg",
+                      "category":  "audio",
+                      "alias":  "boost1",
+                      "source":  "apk_decoded/assets/boost1.ogg",
+                      "sha256":  "30490E65BA9112EA01339CECC60EE36015D426A9EAC0FF5949963D378AA14E47",
+                      "size":  46128,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/boost1b.ogg",
+                      "category":  "audio",
+                      "alias":  "boost1b",
+                      "source":  "apk_decoded/assets/boost1b.ogg",
+                      "sha256":  "A82DF66CAEEEC4E476F3FA54040AFE290675A36EAA4053F6C3B1501C0F22A06E",
+                      "size":  47611,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/boost2.ogg",
+                      "category":  "audio",
+                      "alias":  "boost2",
+                      "source":  "apk_decoded/assets/boost2.ogg",
+                      "sha256":  "D32536E3EBAAFE919B87CFB5952A9E4F4B4B482ADB31B82CA66CAAE9093B68AB",
+                      "size":  48262,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/boostAuto.ogg",
+                      "category":  "audio",
+                      "alias":  "boostAuto",
+                      "source":  "apk_decoded/assets/boostAuto.ogg",
+                      "sha256":  "F3559008937C6B91011CD7E9ED7B3A17B6990C3740C3EB62AC9DAF6ACAFBE3B5",
+                      "size":  35109,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/boostGem.ogg",
+                      "category":  "audio",
+                      "alias":  "boostGem",
+                      "source":  "apk_decoded/assets/boostGem.ogg",
+                      "sha256":  "9C69B4715574D36F53F8B5BCD949CC468400B0EB1BBDEADF938C8F38A6877969",
+                      "size":  47788,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/build.ogg",
+                      "category":  "audio",
+                      "alias":  "build",
+                      "source":  "apk_decoded/assets/build.ogg",
+                      "sha256":  "470EB7561AB0844E6A6E8801CC07B37C06F82F250C27F430692A71B4E381F8A7",
+                      "size":  24303,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/carArrive.ogg",
+                      "category":  "audio",
+                      "alias":  "carArrive",
+                      "source":  "apk_decoded/assets/carArrive.ogg",
+                      "sha256":  "22A2407E1BC09A6E0094F0677D5DAAFEE0416FFA7B8ED22E98CEF06B282EB1BB",
+                      "size":  25005,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/carLeave.ogg",
+                      "category":  "audio",
+                      "alias":  "carLeave",
+                      "source":  "apk_decoded/assets/carLeave.ogg",
+                      "sha256":  "6F318B2CCBA25159D5ABECC08CCF1E3EC55FC2EBEAA1F2ACA1B54FE6547AF07F",
+                      "size":  25019,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/cashRegister.ogg",
+                      "category":  "audio",
+                      "alias":  "cashRegister",
+                      "source":  "apk_decoded/assets/cashRegister.ogg",
+                      "sha256":  "C3595308AEDDFA0EC80703D3184C2CAA170B180675ACC729C1419D66B164D811",
+                      "size":  20215,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/chicken.ogg",
+                      "category":  "audio",
+                      "alias":  "chicken",
+                      "source":  "apk_decoded/assets/chicken.ogg",
+                      "sha256":  "F7B1E1D51C73B3A997F223BE7B6B50E2B7BDDBF5B07091724A03F9AF082163BA",
+                      "size":  10164,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/clean.ogg",
+                      "category":  "audio",
+                      "alias":  "clean",
+                      "source":  "apk_decoded/assets/clean.ogg",
+                      "sha256":  "537F76121B99C5B92AC489A53F35521B997B331F210D852B1C9AC8089B9A8A09",
+                      "size":  68813,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/click1.ogg",
+                      "category":  "audio",
+                      "alias":  "click1",
+                      "source":  "apk_decoded/assets/click1.ogg",
+                      "sha256":  "04F8F0F84D89DE32ACECBF6F03CDE5A781B87D06182F23C9ED052661A419E130",
+                      "size":  12116,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/click2.ogg",
+                      "category":  "audio",
+                      "alias":  "click2",
+                      "source":  "apk_decoded/assets/click2.ogg",
+                      "sha256":  "4B7018D33603BCBC720B17A8C9E12A361257FBFF75E780290D7F0C593A6FC89C",
+                      "size":  12156,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/customize.ogg",
+                      "category":  "audio",
+                      "alias":  "customize",
+                      "source":  "apk_decoded/assets/customize.ogg",
+                      "sha256":  "7614F82AFBF4AEF8FFCB7E1237C8189AB67D69194B3D7D2CFC2C1DB9CEFE03D1",
+                      "size":  20256,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/door.ogg",
+                      "category":  "audio",
+                      "alias":  "door",
+                      "source":  "apk_decoded/assets/door.ogg",
+                      "sha256":  "9DE204C175872D13ED753C071EFFB11015238BD7ADCF0A71690C045E75E96CFC",
+                      "size":  14968,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/drag.ogg",
+                      "category":  "audio",
+                      "alias":  "drag",
+                      "source":  "apk_decoded/assets/drag.ogg",
+                      "sha256":  "4236580311EFDC42A76136F27CDA2B2F9D672E975761C30A9700C99E62C15553",
+                      "size":  20198,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/explode.ogg",
+                      "category":  "audio",
+                      "alias":  "explode",
+                      "source":  "apk_decoded/assets/explode.ogg",
+                      "sha256":  "1B80566E1504BBDE17B5EC9B27FC55BBA069D92B78F204162D38B747A319E288",
+                      "size":  36397,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/gem.ogg",
+                      "category":  "audio",
+                      "alias":  "gem",
+                      "source":  "apk_decoded/assets/gem.ogg",
+                      "sha256":  "056924D884E505285FDCA49C2A6162D62A012BAB1EDFCCFE48815BAEED5FB2A4",
+                      "size":  36521,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/gemUsed.ogg",
+                      "category":  "audio",
+                      "alias":  "gemUsed",
+                      "source":  "apk_decoded/assets/gemUsed.ogg",
+                      "sha256":  "3CA6290D41AE53147A63FFF2237B5D3474CA7CB2863BC51B7ABEAF61CB2DF2B2",
+                      "size":  36447,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/giftOpen.ogg",
+                      "category":  "audio",
+                      "alias":  "giftOpen",
+                      "source":  "apk_decoded/assets/giftOpen.ogg",
+                      "sha256":  "5BE0FB04254F6396627BD801379171FF760B967CA1FD583E52E9ACF2F8AA7915",
+                      "size":  38194,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/giftPreOpen.ogg",
+                      "category":  "audio",
+                      "alias":  "giftPreOpen",
+                      "source":  "apk_decoded/assets/giftPreOpen.ogg",
+                      "sha256":  "6F624AC7C944036F1BF205A4452B4AF8F18FFFF7B3B9C4FC2BC534A258E52D02",
+                      "size":  40045,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/gold.ogg",
+                      "category":  "audio",
+                      "alias":  "gold",
+                      "source":  "apk_decoded/assets/gold.ogg",
+                      "sha256":  "262500164F12F29C936268384B2DA121A4E8A1FFBE8F858613DB4BA66E498333",
+                      "size":  10364,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/happy.ogg",
+                      "category":  "audio",
+                      "alias":  "happy",
+                      "source":  "apk_decoded/assets/happy.ogg",
+                      "sha256":  "8C69C9B15B22B8AFC1866867FB2BC326B2E79A9F8B86D4C5B7F0C80FE42134A6",
+                      "size":  13464,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain1.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain1",
+                      "source":  "apk_decoded/assets/hchain1.ogg",
+                      "sha256":  "704FD44FBB1FD0FA28AB7705027A1ED8F4A784A5EEC6D24D4E458EF175E9204C",
+                      "size":  12414,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain2.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain2",
+                      "source":  "apk_decoded/assets/hchain2.ogg",
+                      "sha256":  "FC3D366A459C7612861DC19532B6073EC1AFF8EEB76398FAAC14911613EF1B42",
+                      "size":  12354,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain3.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain3",
+                      "source":  "apk_decoded/assets/hchain3.ogg",
+                      "sha256":  "3A39536044CF4B8953017B97B128FE6B75CC4211E3E9B2CB7593AD02CD0FA875",
+                      "size":  12390,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain4.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain4",
+                      "source":  "apk_decoded/assets/hchain4.ogg",
+                      "sha256":  "1912BEFB471E7462389F366615E76CD8A46CC9B5DD788E22CBCF8AA051A6828A",
+                      "size":  12462,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain5.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain5",
+                      "source":  "apk_decoded/assets/hchain5.ogg",
+                      "sha256":  "ECDC0675F93199024F542ED3D9F1E3D9718AE91148D6F3B7FF9FD0CAB5D4C97E",
+                      "size":  12295,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain6.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain6",
+                      "source":  "apk_decoded/assets/hchain6.ogg",
+                      "sha256":  "B405AEC28BBED99DA68315E4D539CC19FE0CE5A99FA58AA97F150B8C8CD299E8",
+                      "size":  12349,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain7.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain7",
+                      "source":  "apk_decoded/assets/hchain7.ogg",
+                      "sha256":  "85A1E87AA9D3A3994F2B3032C5A06ADFDA13EFE6CC1617359893F7CE87D21BC0",
+                      "size":  12157,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain8.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain8",
+                      "source":  "apk_decoded/assets/hchain8.ogg",
+                      "sha256":  "89F58C5C844658E458D6AA5016D6A6D9F62CDF3354151C0930D9483DECFDCD92",
+                      "size":  12400,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchain9.ogg",
+                      "category":  "audio",
+                      "alias":  "hchain9",
+                      "source":  "apk_decoded/assets/hchain9.ogg",
+                      "sha256":  "043F10A6F7C044FB070E4C74C5F15316392C46E3A185414BB3D136AA38D11766",
+                      "size":  12272,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/hchainBase.ogg",
+                      "category":  "audio",
+                      "alias":  "hchainBase",
+                      "source":  "apk_decoded/assets/hchainBase.ogg",
+                      "sha256":  "053060EC530898BA0C408F44D02277FBFC6F9E2927EBF273ED0AA8F1371036EE",
+                      "size":  12014,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/inbox.ogg",
+                      "category":  "audio",
+                      "alias":  "inbox",
+                      "source":  "apk_decoded/assets/inbox.ogg",
+                      "sha256":  "B0C41E4BEA96C7E3510D60558853AD39590DFFA11E7A7AC1A3EFA489F8C2512A",
+                      "size":  10894,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/inspector1.ogg",
+                      "category":  "audio",
+                      "alias":  "inspector1",
+                      "source":  "apk_decoded/assets/inspector1.ogg",
+                      "sha256":  "5EA6923C62DE49CB422047C360B4B772A93A1A9E019B8459BEF5C01389B563C9",
+                      "size":  23371,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/inspector2.ogg",
+                      "category":  "audio",
+                      "alias":  "inspector2",
+                      "source":  "apk_decoded/assets/inspector2.ogg",
+                      "sha256":  "0B146EEDEDE031DF2E176237912240D27AF661504C7562C1DD54DEC75A2E7EDE",
+                      "size":  23732,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/inspector3.ogg",
+                      "category":  "audio",
+                      "alias":  "inspector3",
+                      "source":  "apk_decoded/assets/inspector3.ogg",
+                      "sha256":  "5CFA7D9B076C4BB381D6059E0D358DA83A4D7B72A102045A0E27B6A08C9C80F0",
+                      "size":  23456,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/item.ogg",
+                      "category":  "audio",
+                      "alias":  "item",
+                      "source":  "apk_decoded/assets/item.ogg",
+                      "sha256":  "9F8F1A14CF432318F24B333E7EEA87CDBAC83949F9B7A3111B7B65080DA9DA6D",
+                      "size":  19372,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/laundry.ogg",
+                      "category":  "audio",
+                      "alias":  "laundry",
+                      "source":  "apk_decoded/assets/laundry.ogg",
+                      "sha256":  "B6F24F1D465C32B2BC1C93D2C4018082ECFBF8C6810797A2971B4B609E78F24F",
+                      "size":  20259,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/levelUp.ogg",
+                      "category":  "audio",
+                      "alias":  "levelUp",
+                      "source":  "apk_decoded/assets/levelUp.ogg",
+                      "sha256":  "56BC0E0F65823F3EF6ABEA22280247BFBC843E49411B4C61171639A6062AFADE",
+                      "size":  28269,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/love.ogg",
+                      "category":  "audio",
+                      "alias":  "love",
+                      "source":  "apk_decoded/assets/love.ogg",
+                      "sha256":  "998703F92F04AF74DCF17BE27985B016B9246ABB63466648057F9A5471DEA4EA",
+                      "size":  8654,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/music_intro.ogg",
+                      "category":  "audio",
+                      "alias":  "music_intro",
+                      "source":  "apk_decoded/assets/music_intro.ogg",
+                      "sha256":  "6127AE0564C8DFD2AAD80498D0A9817351F131D0E80782593E17AA4B35936727",
+                      "size":  654561,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/music_radio1.ogg",
+                      "category":  "audio",
+                      "alias":  "music_radio1",
+                      "source":  "apk_decoded/assets/music_radio1.ogg",
+                      "sha256":  "C3089D4F5158DBBFDB239224BC94B532B77044C9B12CCBFFDEEDA4B4C94BB07A",
+                      "size":  1502438,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/music_radio2.ogg",
+                      "category":  "audio",
+                      "alias":  "music_radio2",
+                      "source":  "apk_decoded/assets/music_radio2.ogg",
+                      "sha256":  "A120A16366FEEDDA638EFE7748367C8B3F2F4EE7A8B2AA418E8E2B7394E370DD",
+                      "size":  1420314,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/music_radio3.ogg",
+                      "category":  "audio",
+                      "alias":  "music_radio3",
+                      "source":  "apk_decoded/assets/music_radio3.ogg",
+                      "sha256":  "1A15996589646A3BF7539CF735C6F18648C60C520316EA40CDBD440A23925FDB",
+                      "size":  868305,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/pop.ogg",
+                      "category":  "audio",
+                      "alias":  "pop",
+                      "source":  "apk_decoded/assets/pop.ogg",
+                      "sha256":  "6570EFAF76B8996E71E959513BD4E6EB86BCC32B0AF6949BF6D7B60BC1635D98",
+                      "size":  5214,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/quest.ogg",
+                      "category":  "audio",
+                      "alias":  "quest",
+                      "source":  "apk_decoded/assets/quest.ogg",
+                      "sha256":  "ED50A01E4B22E86BE8742BE6E72938DA6926925524E8D9FFBA42524733E1F1F9",
+                      "size":  18752,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/questComplete1.ogg",
+                      "category":  "audio",
+                      "alias":  "questComplete1",
+                      "source":  "apk_decoded/assets/questComplete1.ogg",
+                      "sha256":  "4525D24179703594EEC33E9C06724519820C082666897B54F8E6413BB22C2CD5",
+                      "size":  22134,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/questComplete2.ogg",
+                      "category":  "audio",
+                      "alias":  "questComplete2",
+                      "source":  "apk_decoded/assets/questComplete2.ogg",
+                      "sha256":  "C940815E087E33212C81D2B3D2C3EE8420A71DE1F581383C345F5DEAE6D2861B",
+                      "size":  18592,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/questComplete3.ogg",
+                      "category":  "audio",
+                      "alias":  "questComplete3",
+                      "source":  "apk_decoded/assets/questComplete3.ogg",
+                      "sha256":  "4520FF97C8553A1443BE4EE708241D7A35D632AD19D57DCA2656CBD692409048",
+                      "size":  18967,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/recycle.ogg",
+                      "category":  "audio",
+                      "alias":  "recycle",
+                      "source":  "apk_decoded/assets/recycle.ogg",
+                      "sha256":  "D858E30B3DA64460D3E7BBB1702EB68B64BB03B14BFC6915B3CF5BE98F40F148",
+                      "size":  36420,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/sleep1.ogg",
+                      "category":  "audio",
+                      "alias":  "sleep1",
+                      "source":  "apk_decoded/assets/sleep1.ogg",
+                      "sha256":  "09E80F8E7A6EFFB2E838060C87C379DAA99F7925A3BD32F630B93B19FC47408D",
+                      "size":  26995,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/sleep2.ogg",
+                      "category":  "audio",
+                      "alias":  "sleep2",
+                      "source":  "apk_decoded/assets/sleep2.ogg",
+                      "sha256":  "251FA31268705D677DB8C8202AC680452FA21ADCAD67A7E7943FB2192B6D5DB3",
+                      "size":  26875,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/slide1.ogg",
+                      "category":  "audio",
+                      "alias":  "slide1",
+                      "source":  "apk_decoded/assets/slide1.ogg",
+                      "sha256":  "EF97F9A5DC24E0FD7E1520B33FE5D788164E6734D111D57672B3389FD44E5F8D",
+                      "size":  7817,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/slide2.ogg",
+                      "category":  "audio",
+                      "alias":  "slide2",
+                      "source":  "apk_decoded/assets/slide2.ogg",
+                      "sha256":  "A6F0942E80EA96264FA6F532255DE30853064BBCAC6089B500F9BED1114AE6CC",
+                      "size":  8149,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/splash.ogg",
+                      "category":  "audio",
+                      "alias":  "splash",
+                      "source":  "apk_decoded/assets/splash.ogg",
+                      "sha256":  "7D8DED5C7EC75716B032AF4A6FE6EB794DE19E59120E1C1552308EEC849D076A",
+                      "size":  16282,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/theft.ogg",
+                      "category":  "audio",
+                      "alias":  "theft",
+                      "source":  "apk_decoded/assets/theft.ogg",
+                      "sha256":  "CEB47E52D90FFFA45D12DFC4BEA47AF3DE1DEBD2E59F8BA62DBB73F52FA3F385",
+                      "size":  15210,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/trash.ogg",
+                      "category":  "audio",
+                      "alias":  "trash",
+                      "source":  "apk_decoded/assets/trash.ogg",
+                      "sha256":  "B524A5D6701BF783E1FA39FE439DF6623F7F29D37852887BC7B05A584BEF157E",
+                      "size":  30467,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/upgrade.ogg",
+                      "category":  "audio",
+                      "alias":  "upgrade",
+                      "source":  "apk_decoded/assets/upgrade.ogg",
+                      "sha256":  "8BE8D385EF7D7A2924C36D0BA11527BF5AF8DB746825719EB7EC4937981C821D",
+                      "size":  25041,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/validate.ogg",
+                      "category":  "audio",
+                      "alias":  "validate",
+                      "source":  "apk_decoded/assets/validate.ogg",
+                      "sha256":  "88A70C7B3EC8814A20E50D80378CC8BF56F496A7ED11D9E5B0AD5F8B72BDCA16",
+                      "size":  20211,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/audio/xp.ogg",
+                      "category":  "audio",
+                      "alias":  "xp",
+                      "source":  "apk_decoded/assets/xp.ogg",
+                      "sha256":  "CA64070D5FCC3D16C3EA50D6C22DB444740DE7F4D8C8E825ABBCB4FC71A2F4D2",
+                      "size":  20217,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/font/Budmo-jiggler.ttf",
+                      "category":  "font",
+                      "alias":  "roof",
+                      "source":  "apk_decoded/assets/assets/fonts/Budmo-jiggler.ttf",
+                      "sha256":  "D808E9F7BD5044871275D9E82E66796CB5BA0C096CC082C264436CD05950E861",
+                      "size":  78492,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/font/Cicle_Gordita.ttf",
+                      "category":  "font",
+                      "alias":  "large",
+                      "source":  "apk_decoded/assets/assets/fonts/Cicle_Gordita.ttf",
+                      "sha256":  "32D365D16C956856B041363F75B38AF2866CF680B205DD350911A8992E04D7EB",
+                      "size":  37884,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/font/Gnuolane-Reg.ttf",
+                      "category":  "font",
+                      "alias":  "small",
+                      "source":  "apk_decoded/assets/assets/fonts/Gnuolane-Reg.ttf",
+                      "sha256":  "3AFE5B015C84DD599C0161481FD1DE2CFF7AB19D91F99E57CF037512D4457EE8",
+                      "size":  90148,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/font/Ubuntu.ttf",
+                      "category":  "font",
+                      "alias":  "ubuntu",
+                      "source":  "apk_decoded/assets/assets/Ubuntu.ttf",
+                      "sha256":  "FF6C85B5B809994E8F4A24027DB9D6D64505001B0CB2FA7176AC3377E94A6E4F",
+                      "size":  353824,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/lang/de.mo",
+                      "category":  "lang",
+                      "alias":  "de",
+                      "source":  "legacy/client/lang/de.mo",
+                      "sha256":  "FA6312D14A9C78AE9B59057A5E2CB96995865AF66364B7F18B58890F7453171A",
+                      "size":  75810,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/lang/en.mo",
+                      "category":  "lang",
+                      "alias":  "en",
+                      "source":  "legacy/client/lang/en.mo",
+                      "sha256":  "0D898818F6BF1BAEBF6A3FA1DF569AD5BD94BAA7E6E105CE9CD01D244C146050",
+                      "size":  73047,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/lang/es.mo",
+                      "category":  "lang",
+                      "alias":  "es",
+                      "source":  "legacy/client/lang/es.mo",
+                      "sha256":  "817E272D9B08F6B300F19043A3F6784398C6CF537DCAB63508BFE59C81B44EFF",
+                      "size":  76330,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/lang/fr.mo",
+                      "category":  "lang",
+                      "alias":  "fr",
+                      "source":  "legacy/client/lang/fr.mo",
+                      "sha256":  "A88C7B21E9DD2B07003171F59D677C2BF34A68E91959F399996758A1F42C88EA",
+                      "size":  79943,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/lang/it.mo",
+                      "category":  "lang",
+                      "alias":  "it",
+                      "source":  "legacy/client/lang/it.mo",
+                      "sha256":  "5D185412946C211E3FCD380AC81446E01767F0E8466F3C797292BFA3EFDFF127",
+                      "size":  76080,
+                      "width":  null,
+                      "height":  null
+                  },
+                  {
+                      "path":  "res/lang/pt.mo",
+                      "category":  "lang",
+                      "alias":  "pt",
+                      "source":  "legacy/client/lang/pt.mo",
+                      "sha256":  "3CF1E8578AF89082D1FDC4AB2A80D4F7CE5407504091FE49B0F19C6DF4EC06B2",
+                      "size":  75347,
+                      "width":  null,
+                      "height":  null
+                  }
+              ]
+}
