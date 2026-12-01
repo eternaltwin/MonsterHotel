@@ -32,7 +32,7 @@ test('the release build preserves files added manually to public', async t => {
   await writeFile(path, 'keep this file', { flag: 'wx' });
   t.after(() => rm(path));
   await assert.rejects(
-    execFile('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', 'scripts/BuildRelease.ps1']),
+    execFile(process.execPath, ['tools/build.mjs']),
     /Move the untracked release entry public\/release-test-manual.txt/
   );
   assert.equal(await readFile(path, 'utf8'), 'keep this file');
@@ -99,6 +99,16 @@ test('a release starts from public and dist with only production dependencies', 
   }
 
   try {
+    await t.test('concurrent deployment migrations apply the schema once', async () => {
+      const [node, ...args] = manifest.scripts['katal:migrate'].split(' ');
+      assert.equal(node, 'node');
+      const env = { ...process.env, DATABASE_URL: `postgres://monster:local-test-only@127.0.0.1:${dbPort}/postgres` };
+      delete env.MH_ORIGIN;
+      const run = () => execFile(process.execPath, args, { cwd: release, env, timeout: 15000 });
+      const results = await Promise.all([run(), run()]);
+      assert.deepEqual(results.map(result => result.stdout.trim()).sort(), ['Applied migrations: 2', 'Database schema is up to date']);
+    });
+
     await t.test('the HTTPS origin enables Secure cookies and all release assets are served', async t => {
       const { local, origin } = await startRuntime(t, 'https://monster-hotel.example');
       for (const path of ['/', '/game.js', '/online.css', '/online.js', '/res.pak', '/audio/ambiant.wav']) {

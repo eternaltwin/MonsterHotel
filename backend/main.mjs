@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { createHash } from 'node:crypto';
+import { migrate } from './migrations.mjs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import pg from 'pg';
@@ -23,23 +23,7 @@ try {
   const core=createRequire(import.meta.url)(corePath).MonsterHotelCore;
   core.init(await readFile(new URL(dataPath,import.meta.url),'utf8'));
   if(core.dataVersion() !== DATA_VERSION) throw new Error('backend and core data versions differ');
-  const migrations=await Promise.all(['001_initial.sql','002_data_version.sql'].map(async (name,index)=>{
-    const sql=await readFile(new URL(name,migrationsRoot),'utf8');
-    return {version:index+1,sql,checksum:createHash('sha256').update(sql).digest('hex')};
-  }));
-  await db.transaction(async tx=>{
-    await tx.query('SELECT pg_advisory_xact_lock($1)',[124615741]);
-    await tx.query('CREATE TABLE IF NOT EXISTS schema_migrations (version INTEGER PRIMARY KEY, checksum TEXT NOT NULL)');
-    const applied=(await tx.query('SELECT version,checksum FROM schema_migrations ORDER BY version')).rows;
-    for(const [index,row] of applied.entries()) {
-      const migration=migrations.find(m=>m.version===row.version);
-      if(row.version!==index+1 || !migration || migration.checksum!==row.checksum) throw new Error('unknown, missing or changed migration '+row.version);
-    }
-    for(const migration of migrations) if(!applied.some(row=>row.version===migration.version)) {
-      await tx.query(migration.sql);
-      await tx.query('INSERT INTO schema_migrations(version,checksum) VALUES($1,$2)',[migration.version,migration.checksum]);
-    }
-  });
+  await migrate(db, migrationsRoot);
   const server=createServer({origin:MH_ORIGIN,secureCookies:origin.protocol==='https:',webRoot},createRepository(db),core);
   server.listen(port,MH_HOST,()=>console.log(`MonsterHotel standalone listening on ${MH_HOST}:${port}`));
   let stopping=false;

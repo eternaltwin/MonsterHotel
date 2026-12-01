@@ -9,7 +9,10 @@ Depuis la racine du checkout, le serveur de d?ploiement ex?cute les commandes su
 ```sh
 npm ci --omit=dev
 npm run build
+npm run katal:migrate
 ```
+
+La commande `katal:migrate` utilise uniquement `DATABASE_URL`. Après le build, elle applique les migrations PostgreSQL en attente et quitte. Le déploiement doit attendre son succès avant de démarrer la nouvelle version. Une seconde exécution vérifie les migrations déjà appliquées.
 
 Le build requiert Node.js 22.15 ou sup?rieur, PowerShell (Windows PowerShell sur Windows, `pwsh` sur Linux) et la toolchain du projet pour le syst?me du runner. Provisionner son r?pertoire dans `.tools/` ou d?finir `MH_TOOLS_DIR` avec un chemin absolu. Il contient :
 

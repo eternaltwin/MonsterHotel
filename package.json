@@ -9,14 +9,15 @@
   },
   "scripts": {
     "build": "node tools/build.mjs",
-    "build:web": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/BuildWeb.ps1",
-    "build:server": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/BuildServer.ps1",
+    "build:web": "node tools/build.mjs web",
+    "build:server": "node tools/build.mjs server",
     "test:backend": "node --test --test-concurrency=1 tests/backend/*.test.mjs",
+    "katal:migrate": "node dist/migrate.mjs",
     "start": "node dist/main.mjs --packaged",
     "test:package": "npm run build && node --test tests/packaging/release.test.mjs",
     "dev": "npm run build:server && npm run build:web && node tools/dev.mjs",
-    "test:web": "npm run build:server && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/BuildWeb.ps1 -TestHooks && node --test --test-concurrency=1 tests/web/*.test.mjs",
-    "test:experience": "npm run build:server && powershell -NoProfile -ExecutionPolicy Bypass -File scripts/BuildWeb.ps1 -TestHooks && node --test --test-concurrency=1 tests/web-experience/*.test.mjs",
+    "test:web": "npm run build:server && node tools/build.mjs web -TestHooks && node --test --test-concurrency=1 tests/web/*.test.mjs",
+    "test:experience": "npm run build:server && node tools/build.mjs web -TestHooks && node --test --test-concurrency=1 tests/web-experience/*.test.mjs",
     "test:localization": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/TestLocalization.ps1"
   },
   "dependencies": {

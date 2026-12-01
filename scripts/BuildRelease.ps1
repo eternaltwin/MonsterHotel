@@ -56,7 +56,7 @@ try {
 
     & "$PSScriptRoot/BuildWeb.ps1" -OutDir $public -ToolsDir (Join-Path $stage 'tools')
     & "$PSScriptRoot/BuildServer.ps1" -OutDir $dist
-    Copy-Item -LiteralPath 'backend/main.mjs','backend/repository.mjs','backend/server.mjs','backend/version.mjs','res/data/data.cdb' -Destination $dist
+    Copy-Item -LiteralPath 'backend/main.mjs','backend/migrate.mjs','backend/migrations.mjs','backend/repository.mjs','backend/server.mjs','backend/version.mjs','res/data/data.cdb' -Destination $dist
     $migrations = New-Item -ItemType Directory -Path (Join-Path $dist 'db')
     Copy-Item -Path 'db/*.sql' -Destination $migrations.FullName
     @{
